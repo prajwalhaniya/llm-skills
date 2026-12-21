@@ -126,6 +126,7 @@ Before writing code, read the reference file for the language or framework you'r
 - **Python** (scripts, FastAPI/Flask/Django, LangChain/LangGraph, data work) → `references/python.md`
 - **React** (JSX/TSX components, hooks, Next.js pages, React Native) → `references/react.md`
 - **Node.js** (server-side JS/TS: Express, Fastify, Nest, Lambda handlers, workers, CLIs) → `references/nodejs.md`
+- **C++** (libraries, services, CLIs, embedded, game/engine code) → `references/cpp.md`. For ownership, concurrency, and build-level decisions, also read the sibling `cpp-expert` skill.
 
 For any other language, apply the general rules above along with that language's own conventions and the existing codebase's style.
 
